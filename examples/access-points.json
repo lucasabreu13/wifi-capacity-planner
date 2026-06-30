@@ -1,0 +1,7 @@
+{
+  "access_points": [
+    { "name": "AP-Lobby", "clients": 42, "max_clients": 60, "channel_utilization": 68, "avg_rssi": -61 },
+    { "name": "AP-Backoffice", "clients": 22, "max_clients": 50, "channel_utilization": 38, "avg_rssi": -57 },
+    { "name": "AP-Events", "clients": 71, "max_clients": 70, "channel_utilization": 84, "avg_rssi": -72 }
+  ]
+}

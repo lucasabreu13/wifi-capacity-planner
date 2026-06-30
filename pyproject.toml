@@ -1,0 +1,9 @@
+[project]
+name = "wifi-capacity-planner"
+version = "0.1.0"
+description = "Corporate Wi-Fi capacity planner"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
